@@ -12,10 +12,14 @@ Field	Details
 Project Title	Tic Tac Toe Game
 Student Name	
 Nandan Kumar Ray
-ERP ID	RU-26-02777
-Email	nandan.kumar@rungta.org
-Section	B2
+ERP ID	
+RU-26-02777
+Email
+nandan.kumar@rungta.org
+Section
+B2
 🎯 Features
+
 3 × 3 board with positions numbered 1 to 9
 Two players, with X moving first
 Rejects text and numbers outside 1–9
