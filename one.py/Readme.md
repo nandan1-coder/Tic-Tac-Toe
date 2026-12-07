@@ -10,16 +10,12 @@ The first player to get three marks in a row, column or diagonal wins. If all ni
 
  Field  Details 
 
- Project Title 
- Tic Tac Toe Game 
- Student Name 
- Nandan Kumar Ray 
- ERP ID 
- RU-26-02777 
- Email 
- nandan.kumar@rungta.org 
- Section 
- B2 
+- #Project Title 
+- #Tic Tac Toe Game 
+- #Student Name : Nandan Kumar Ray 
+- #ERP ID : RU-26-02777 
+- #Email : nandan.kumar@rungta.org 
+- #Section :B2 
 
 ## 🎯 Features
 
